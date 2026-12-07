@@ -1,0 +1,13 @@
+{
+  "name": "cc-capsule",
+  "description": "cc-capsule: usage capsule and idle auto compact for Claude Code",
+  "owner": {
+    "name": "liudq38-arch"
+  },
+  "plugins": [
+    {
+      "name": "cc-capsule",
+      "source": "./"
+    }
+  ]
+}

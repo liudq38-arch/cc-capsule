@@ -1,0 +1,10 @@
+{
+  "name": "cc-capsule",
+  "version": "0.2.0",
+  "description": "A capsule by the prompt: 5h and weekly usage, context fill, prompt-cache hit rate and countdown; compacts idle long sessions before the cache expires.",
+  "author": {
+    "name": "liudq38-arch"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
