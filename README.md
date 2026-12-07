@@ -41,7 +41,7 @@
 
 ## 安装
 
-这是私有仓库：安装的人要能在 GitHub 上看到它（由仓库主人邀请），而且自己电脑上的 git 已经能访问 github.com（配好 SSH key，或者先运行 `gh auth login` 再运行 `gh auth setup-git`）。安装过程不会弹出登录。
+安装时会从 GitHub 拉取代码，需要电脑能访问 github.com。
 
 在终端里的 Claude Code 输入框中输入：
 
